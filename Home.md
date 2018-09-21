@@ -17,7 +17,6 @@ https://qiita.com/tnoho/items/f5afa3ba749eed9b9716
 # JavaScriptでの実装
 
 WebRTCハンズオン 準備編　 
-
 https://qiita.com/massie_g/items/6141a1020dd8bdf6574e
 
 WebRTCハンズオン 本編　
